@@ -457,3 +457,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
   html { scroll-behavior: auto; }
   .guide-tile { transition: none; }
 }
+/* Keep the menu toggle above the mobile navigation overlay. */
+@media (max-width: 980px) {
+  .menu-toggle { position: relative; z-index: 60; cursor: pointer; }
+  .main-nav { z-index: 50; }
+}
