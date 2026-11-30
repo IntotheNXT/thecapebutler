@@ -18,7 +18,7 @@ All pages share `styles.css` and `script.js`. Static site, hosted on GitHub Page
 - This is a personal recommendations site, not a booking platform.
 - Check every listing's current opening hours, availability and child policies before travel.
 - Don't publish Greyton as a recommendation: it is intentionally excluded.
-- The general contact address used for now is `bas.kemme@gmail.com`. It is only linked from a low-key personal-help CTA and the footer.
+- The general contact address used for now is `bas.kemme@gmail.com`. It is only displayed in the footer's “Say hello” section; there is no separate commercial enquiry call to action.
 
 ## Add a personal photo
 
