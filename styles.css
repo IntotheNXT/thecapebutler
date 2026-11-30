@@ -454,14 +454,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .main-nav { z-index: 50; }
 }
 
-/* Personal photographs: hide the diary until locally hosted images are available. */
-.photo-diary { background: #e8e0d2; }
-.photo-diary[hidden], .diary-photo[hidden] { display: none; }
-.diary-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; margin-top: 52px; }
-.diary-photo { margin: 0; min-width: 0; background: rgba(255,255,255,.3); }
-.diary-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
-.diary-photo figcaption { color: #64716c; font-size: 12px; padding: 14px 0 0; }
-@media (max-width: 720px) { .diary-grid { grid-template-columns: 1fr; gap: 24px; } .diary-photo img { aspect-ratio: 5 / 4; } }
 
 /* Additional stops from the original Cape Winelands itinerary.
    Kept separate from personal favourites so provenance stays clear. */
