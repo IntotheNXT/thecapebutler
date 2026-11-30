@@ -34,3 +34,24 @@ The story section on the homepage uses a temporary Winelands landscape image. On
 - The accommodation collection is based on the user's “Afrika accomodatie” notes dated 30 May 2024.
 - The food section draws on the existing Cape itinerary and later recommendations.
 - La Petite Ferme in Franschhoek is included as the place where the site's owners got married.
+
+
+## Original itinerary additions (November 2026)
+
+The source is `Fleur's Winelands Itinerary for Gloobles.xlsx`, a 12-day route shared with us.
+
+The pages now contain a dedicated **From the original 12-day itinerary** section:
+- `eat-drink.html`: 30 additional restaurants, wine estates and coffee stops, grouped by region.
+- `stay.html`: Leeu Estates, Vergenoegd Löw, The Shark Bay and the Perfect Hideaways beach-villa option.
+- `do-discover.html`: 23 specific activity/location ideas, plus airport pickup and menu-planning notes.
+
+Entries are labelled as **from the itinerary** and do not imply that we have personally visited, re-visited or verified every place. The existing additions (including Muizenberg, Table Mountain, Lion's Head and the approved activity categories) remain.
+
+Some names in the source were reconciled with current venue names:
+- “Table at the Meye” → The Table at De Meye.
+- “Pearly” → Pearly's.
+- “Quion” → Quoin Rock / its QUARTZ restaurant.
+- “Son's Surf” → Son Surf School (Strand).
+- “Leeuw Estate” → Leeu Estates.
+
+Check current opening arrangements especially for Clara's Barn, as this venue has been operating selected experiences, and any seasonal venues or activities. This was an editorial addition from an existing itinerary, not an independently researched shortlist.

@@ -462,3 +462,41 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .diary-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
 .diary-photo figcaption { color: #64716c; font-size: 12px; padding: 14px 0 0; }
 @media (max-width: 720px) { .diary-grid { grid-template-columns: 1fr; gap: 24px; } .diary-photo img { aspect-ratio: 5 / 4; } }
+
+/* Additional stops from the original Cape Winelands itinerary.
+   Kept separate from personal favourites so provenance stays clear. */
+.notebook-additions { background: #e8e0d2; }
+.notebook-areas { display: grid; gap: 14px; margin-top: 52px; }
+.notebook-area { background: var(--paper); border: 1px solid var(--line); overflow: hidden; }
+.notebook-area summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 22px; padding: 27px 30px; font-family: var(--serif); font-size: clamp(24px, 2.8vw, 35px); font-weight: 500; line-height: 1.2; }
+.notebook-area summary::-webkit-details-marker { display: none; }
+.notebook-area summary:focus-visible { outline: 3px solid #7d9787; outline-offset: -5px; }
+.notebook-area summary small { font-family: var(--sans); font-size: 11px; font-weight: 500; color: #78827b; white-space: nowrap; margin-left: 12px; }
+.notebook-toggle { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 38px; width: 38px; height: 38px; border: 1px solid var(--line); border-radius: 50%; font-family: var(--sans); font-size: 23px; font-weight: 400; transition: transform .2s ease; }
+.notebook-area[open] .notebook-toggle { transform: rotate(45deg); }
+.notebook-area[open] summary { border-bottom: 1px solid var(--line); }
+.notebook-area-lead { color: #5a6861; margin: 22px 30px 0; font-size: 15px; max-width: 760px; }
+.notebook-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 15px; padding: 25px 30px 30px; }
+.notebook-card { display: flex; flex-direction: column; min-width: 0; padding: 22px 23px; border: 1px solid var(--line); background: var(--white); }
+.notebook-card h4 { font-family: var(--serif); font-weight: 500; font-size: 25px; line-height: 1.15; margin: 0 0 11px; }
+.notebook-card p { color: #607068; font-size: 14px; line-height: 1.62; margin: 0 0 21px; }
+.notebook-note { color: #75837b; font-size: 10px; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; margin-top: auto; }
+.itinerary-stays .source-caution { font-size: 13px; color: #68756c; margin: 25px 0 0; max-width: 900px; }
+.practical-notes { background: #f3eee4; }
+.practical-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(35px,8vw,110px); }
+.practical-grid h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(39px,4.7vw,62px); line-height: 1.1; margin: 0; }
+.practical-copy p { font-size: 16px; color: #5d6a64; line-height: 1.72; margin: 0 0 21px; }
+.practical-copy strong { color: var(--ink); }
+@media (max-width: 980px) {
+  .notebook-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .practical-grid { grid-template-columns: 1fr; gap: 32px; }
+}
+@media (max-width: 720px) {
+  .notebook-areas { margin-top: 36px; }
+  .notebook-area summary { padding: 22px 18px; font-size: 26px; }
+  .notebook-area summary small { display: block; margin: 7px 0 0; }
+  .notebook-area-lead { margin: 20px 18px 0; }
+  .notebook-grid { grid-template-columns: 1fr; padding: 20px 18px 22px; }
+  .notebook-card { padding: 21px; }
+  .practical-copy p { font-size: 15px; }
+}
