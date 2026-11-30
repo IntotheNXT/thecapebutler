@@ -34,17 +34,3 @@ if (storyPhoto) {
   personalPhoto.src = 'assets/photos/wedding-la-petite-ferme.webp';
 }
 
-// The photo diary is only shown if the locally hosted images have been added to the repo.
-const diary = document.querySelector('#photo-diary');
-if (diary) {
-  diary.querySelectorAll('img[data-photo-src]').forEach(img => {
-    const testImage = new Image();
-    testImage.onload = () => {
-      img.src = testImage.src;
-      const figure = img.closest('figure');
-      if (figure) figure.hidden = false;
-      diary.hidden = false;
-    };
-    testImage.src = img.dataset.photoSrc;
-  });
-}
