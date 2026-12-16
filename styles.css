@@ -486,3 +486,27 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .notebook-grid { grid-template-columns: 1fr; padding: 20px 18px 22px; }
   .notebook-card { padding: 21px; }
 }
+
+/* Direct links to named places, keeping the editorial card layout intact. */
+.place-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+  align-self: flex-start;
+  margin-top: 16px;
+  color: #355b49;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.45;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.place-link:hover { color: #213f30; }
+.place-link:focus-visible { outline: 3px solid #7d9787; outline-offset: 4px; }
+.place-status, .recommendation-card .place-status, .notebook-card .place-status {
+  color: #755336;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 12px 0 0;
+}
